@@ -1,5 +1,5 @@
 - 👋 Hi, I am Oladele. 
-- 📫 How to reach me oladele_abimbola@outlook.com
+- 📫 How to reach me zacchaeusoladele@gmail.com
 
 
 
